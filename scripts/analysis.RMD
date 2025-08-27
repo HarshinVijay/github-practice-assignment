@@ -8,7 +8,11 @@ output: html_document
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
-# 1. What statistical methods I might include in the r code
+# What statistical methods I might include in the r code
+# Include anything a collaborator might want to know about how the code was made
+
+
+
 ```{r}
 1 + 1
 
