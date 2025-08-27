@@ -1,0 +1,16 @@
+---
+title: "Sample analysis"
+author: "Dr. Richards"
+date: "2025-08-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+# 1. What statistical methods I might include in the r code
+```{r}
+1 + 1
+
+```
+
