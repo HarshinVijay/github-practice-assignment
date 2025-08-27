@@ -10,7 +10,7 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 # What statistical methods I might include in the r code
 # Include anything a collaborator might want to know about how the code was made
-
+# I also might include anything about my variables, syntax, or naming format
 
 
 ```{r}
